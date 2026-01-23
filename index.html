@@ -1497,9 +1497,16 @@
             document.getElementById('webviewPage').classList.remove('visible');
             document.getElementById('developerWrapper').classList.add('visible');
         }
+        
+        // Open Telegram
+        function openTelegram() {
+            window.open('https://t.me/+mq7g373RrHViNzg1', '_blank');
+        }
 
-<button onclick="location.href='tg.html'">Join Telegram</button>
-<button onclick="location.href='wa.html'">Join WhatsApp</button>
+        // Open WhatsApp
+        function openWhatsApp() {
+            window.open('https://whatsapp.com/channel/0029Vb7dU6OFi8xZakWrnz42', '_blank');
+        }
 
         // Favorite Functionality
         function toggleFavorite(btn, event) {
